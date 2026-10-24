@@ -1,0 +1,39 @@
+{
+  "expo": {
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#E6F4FE",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false
+    },
+    "icon": "./assets/icon.png",
+    "ios": {
+      "bundleIdentifier": "com.guochao.meetingtranscriber",
+      "infoPlist": {
+        "NSMicrophoneUsageDescription": "会议转录需要使用麦克风录制会议音频，以便实时转换为文字。录音只在本机处理，不会上传。"
+      },
+      "supportsTablet": true
+    },
+    "name": "会议转录",
+    "orientation": "portrait",
+    "plugins": [
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "会议转录需要使用麦克风录制会议音频，以便实时转换为文字。录音只在本机处理，不会上传。"
+        }
+      ],
+      "expo-asset"
+    ],
+    "scheme": "meetingtranscriber",
+    "slug": "meeting-transcriber",
+    "userInterfaceStyle": "light",
+    "version": "1.0.0",
+    "web": {
+      "favicon": "./assets/favicon.png"
+    }
+  }
+}
