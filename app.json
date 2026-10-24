@@ -4,7 +4,7 @@
       "predictiveBackGestureEnabled": false
     },
     "ios": {
-      "bundleIdentifier": "com.guochao.meetingtranscriber",
+      "bundleIdentifier": "com.guochao.meetingios",
       "infoPlist": {
         "NSMicrophoneUsageDescription": "会议转录需要使用麦克风录制会议音频，以便实时转换为文字。录音只在本机处理，不会上传。"
       },
@@ -21,8 +21,8 @@
       ],
       "expo-asset"
     ],
-    "scheme": "meetingtranscriber",
-    "slug": "meeting-transcriber",
+    "scheme": "meetingios",
+    "slug": "meeting-ios",
     "userInterfaceStyle": "light",
     "version": "1.0.0"
   }

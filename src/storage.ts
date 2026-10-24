@@ -2,7 +2,7 @@ import AsyncStorage from '@react-native-async-storage/async-storage';
 
 import type { Session } from './types';
 
-const STORAGE_KEY = 'meeting-transcriber/sessions/v1';
+const STORAGE_KEY = 'meeting-ios/sessions/v1';
 
 export async function loadSessions(): Promise<Session[]> {
   try {
