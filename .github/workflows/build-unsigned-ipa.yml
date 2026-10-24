@@ -41,7 +41,7 @@ jobs:
 
       - name: Build unsigned app
         run: |
-          WORKSPACE=$(ls ios/*.xcworkspace | head -n 1)
+          WORKSPACE=$(ls -d ios/*.xcworkspace | head -n 1)
           SCHEME=$(xcodebuild -list -workspace "$WORKSPACE" | awk '/Schemes:/{getline; print $1; exit}')
           echo "Workspace: $WORKSPACE"
           echo "Scheme: $SCHEME"
