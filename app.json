@@ -1,15 +1,8 @@
 {
   "expo": {
     "android": {
-      "adaptiveIcon": {
-        "backgroundColor": "#E6F4FE",
-        "backgroundImage": "./assets/android-icon-background.png",
-        "foregroundImage": "./assets/android-icon-foreground.png",
-        "monochromeImage": "./assets/android-icon-monochrome.png"
-      },
       "predictiveBackGestureEnabled": false
     },
-    "icon": "./assets/icon.png",
     "ios": {
       "bundleIdentifier": "com.guochao.meetingtranscriber",
       "infoPlist": {
@@ -31,9 +24,6 @@
     "scheme": "meetingtranscriber",
     "slug": "meeting-transcriber",
     "userInterfaceStyle": "light",
-    "version": "1.0.0",
-    "web": {
-      "favicon": "./assets/favicon.png"
-    }
+    "version": "1.0.0"
   }
 }
